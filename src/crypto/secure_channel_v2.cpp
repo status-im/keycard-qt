@@ -9,7 +9,7 @@ namespace Keycard {
 QList<QByteArray> defaultTrustedCaKeys()
 {
     // Default CA of status-keycard-java (KeycardCommandSet.DEFAULT_CA_PUBLIC_KEY).
-    // TODO: confirm the production CA list with the Keycard team before release.
+    // Source https://github.com/keycard-tech/keycard-go/blob/develop/constants.go#L205-2013
     return { QByteArray::fromHex("029AB99EE1E7A71BDF45B3F9C58C99866FF1294D2C1E304E228A86E10C3343501C") };
 }
 
